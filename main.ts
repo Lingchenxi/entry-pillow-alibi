@@ -10,6 +10,16 @@
 // Negotiating with three alarms and losing to all three is the
 // evidence; the softest witness confessing is the injustice.
 // The pillow did nothing but be soft in the wrong room.
+// Courtroom language suits a pillow because it has been accused
+// every morning for a crime committed by the person holding it.
+// Three alarms are not a detail; they are a pattern of warnings,
+// each one heard, weighed, and politely negotiated away.
+// Losing to all three turns snoozing into a small diplomatic defeat.
+// The softest witness is a lovely paradox: comfort itself is asked
+// to testify against the sleeper who demanded that comfort.
+// Pleading not guilty gives the pillow dignity before the punchline.
+// It never set the alarms, never silenced them, never promised.
+// All it did was be exactly as soft as it was designed to be.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // Rewrite after round 1 (2230/4166): plead not guilty, sharper courtroom voice.
