@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Your honour, at midnight he said 'early night', then watched a man restore a boat until 1 a.m. I was awake for all of it.";
+  "Your honour, he set the alarm for 6, negotiated to 6:09, 6:18 and 6:27, then blamed me for the treaty he signed.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
@@ -36,3 +36,6 @@ writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Boat restoration at 1 a.m. is oddly specific.
 // Pillow awake for all of it is the witness twist.
 // Second look 05:21: strongest scene-plus-reversal kept, wording final.
+// Optimization pass 2026-12-19 13:10 PST, eight candidates written.
+// 6:09, 6:18, 6:27 are treaty terms, not snoozes.
+// Blaming the pillow for his own signature is the alibi.
