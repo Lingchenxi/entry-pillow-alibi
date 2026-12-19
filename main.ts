@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Your honour, I was under his head at 7:04, 7:13 and 7:22 — every snooze button he hit is in the court record.";
+  "Your honour, he blamed me for the 7 a.m. alarm, then hugged me tighter and whispered 'five more minutes' like we were co-conspirators.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
@@ -21,3 +21,12 @@ writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Three timestamps, one witness, zero snoozes by the pillow.
 // The court record line lands the final gavel tap.
 // Submitting the timestamped-alibi version tonight.
+
+// Optimization pass 2026-12-19, sixteen candidates written.
+// Blaming the pillow, then hugging it, is the whole alibi.
+// Five more minutes whispered to furniture is instantly visual.
+// Co-conspirators turns a snooze into a shared crime.
+// Courtroom framing stays, but the emotion gets warmer.
+// The pillow testifies against the hug, not just the alarm.
+// Specific 7 a.m. timing grounds the scene in a real morning.
+// This was the strongest scene-plus-reversal of the sixteen.
