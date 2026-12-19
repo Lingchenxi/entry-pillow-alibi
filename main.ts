@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Your honour, he blamed me for the 7 a.m. alarm, then hugged me tighter and whispered 'five more minutes' like we were co-conspirators.";
+  "Your honour, at midnight he said 'early night', then watched a man restore a boat until 1 a.m. I was awake for all of it.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
@@ -30,3 +30,9 @@ writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // The pillow testifies against the hug, not just the alarm.
 // Specific 7 a.m. timing grounds the scene in a real morning.
 // This was the strongest scene-plus-reversal of the sixteen.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// Early night at midnight is already a lie.
+// Boat restoration at 1 a.m. is oddly specific.
+// Pillow awake for all of it is the witness twist.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
